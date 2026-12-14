@@ -1,8 +1,8 @@
 {
-  "version": "4.1.0",
-  "url": "https://github.com/AymanHisham/Vidora-Releases/releases/download/v4.1.0/Vidora-4.1.0-win64.zip",
-  "sha256": "641ab8f7a3f3f898d0df824e6faede07db75ae87b43905c51f3afe5d6798d679",
-  "size": 63816966,
-  "notes": "First Release",
+  "version": "4.1.1",
+  "url": "https://github.com/AymanHisham/Vidora-Releases/releases/download/v4.1.1/Vidora-4.1.1-win64.zip",
+  "sha256": "491143158b4080772b70b58b176c84d035e585ed724c1e4ecf6a3842f23e952a",
+  "size": 63818809,
+  "notes": "test update",
   "mandatory": false
 }
