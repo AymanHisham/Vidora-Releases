@@ -1,8 +1,8 @@
 {
-  "version": "4.1.5",
-  "url": "https://github.com/AymanHisham/Vidora-Releases/releases/download/v4.1.5/Vidora-4.1.5-win64.zip",
-  "sha256": "2dec2b3e50ffa55629e2318dd5968fa652de7f8d823089214b46dbdf650d3d1a",
-  "size": 63823605,
-  "notes": "testing bugs",
+  "version": "4.2.0",
+  "url": "https://github.com/AymanHisham/Vidora-Releases/releases/download/v4.2.0/Vidora-4.2.0-win64.zip",
+  "sha256": "f4299381a89c452a493010346a2731ad4d2df8f7e77a8ad473aea6f582b5624a",
+  "size": 75389228,
+  "notes": "What's new in Vidora 4.2.0\n\n\u2022 Updates install by themselves - Vidora closes, updates and opens again,\n  no black windows.\n\u2022 A new version shows up right away after it's published.\n\u2022 Vidora tells you when an update is ready: update now, or later.\n\u2022 This \"What's new\" window after every update (tick \"Don't show this\n  again\" if you don't want it).",
   "mandatory": false
 }
